@@ -2,6 +2,10 @@ Hi, Rocket.Chat
 
 My work was decentralized, so it's not possible to send just one link with a single pull request or repository, so I decided to create this file with all my work.
 
+If you want, check my presentation:
+
+[![GSOC Open Source Bot Framework](https://img.youtube.com/vi/kuDlwnlX67k/0.jpg)](https://www.youtube.com/watch?v=kuDlwnlX67k)
+
 ## Repositories
 
 This is all the repository needed during my project.
@@ -45,6 +49,18 @@ The community already had a pull request about Rocket.Chat and Rasa, so I added 
 
 * [rasa pull request](https://github.com/RasaHQ/rasa_core/pull/462)
 
-That's it, if you have any question, please, tell me.
+That's it if you have any question, please, tell me.
 
 Thank you very much.
+
+## Future work
+
+* Improve all pull requests with each bot framework request;
+
+* Update the Rocket.Chat.py.sdk with all Rocket.Chat pattern and necessary methods;
+
+* Improve the connectors with connection tests;
+
+* Improve connectors with CIs;
+
+* Make community tests with each connector.
