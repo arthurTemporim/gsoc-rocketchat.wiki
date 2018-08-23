@@ -8,7 +8,7 @@ If you want, check my presentation:
 
 ## Repositories
 
-This is all the repository needed during my project.
+This is all the repository developed during my project.
 
 ### Botkit
 
@@ -49,10 +49,6 @@ The community already had a pull request about Rocket.Chat and Rasa, so I added 
 
 * [rasa pull request](https://github.com/RasaHQ/rasa_core/pull/462)
 
-That's it if you have any question, please, tell me.
-
-Thank you very much.
-
 ## Future work
 
 * Improve all pull requests with each bot framework request;
@@ -64,3 +60,8 @@ Thank you very much.
 * Improve connectors with CIs;
 
 * Make community tests with each connector.
+
+
+That's it if you have any question, please, tell me.
+
+Thank you very much.
