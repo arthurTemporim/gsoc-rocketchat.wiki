@@ -8,7 +8,7 @@ If you want, check my presentation:
 
 ## Repositories
 
-This is all the repository developed during my project.
+This is all the repositories developed during my project.
 
 ### Botkit
 
